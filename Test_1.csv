@@ -1,0 +1,6 @@
+emp_id,name,department,salary
+101.0,Amit,IT,50000
+102.0,Neha,HR,60000
+103.0,Rahul,IT,55000
+104.0,Priya,Finance,-1000
+,Invalid,IT,70000
